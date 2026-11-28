@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 	<head>
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"> 
@@ -17,12 +17,7 @@
 		
 		<script src="/js/modernizr.custom.js"></script>
 
-		<style>
-    html, body {
-      /* Replace #111827 with your actual layout's background hex color code */
-      background: #efefef !important; 
-    }
-  </style>
+		
 		
 		
 		
@@ -32,22 +27,22 @@
 		<nav class="navbar">
   		<!-- Brand Logo -->
   			 
-			 <a href="#" class="nav-logo">
+			 <a href="#home" class="nav-logo" data-target="home">
 				CLARISSE <span style="text-transform: capitalize;">Mc</span>CANN
 			 </a>
   
 			<ul class="nav-links">
 				<li><a href="https://www.linkedin.com/in/clarissemccann" target="_blank" rel="noopener noreferrer">Résumé</a></li>
-				<li><a href="#">COMMERCIAL</a></li>
+				<li><a href="#commercial" data-target="commercial" data-nav="commercial">COMMERCIAL</a></li>
 				<li><a href="#">RESIDENTIAL</a></li>
 				<li><a href="#">CONCEPT</a></li>
 				
 			</ul>
 		</nav>
-			<div class="main">
+			<div class="main"> 
 
-
-				<section class="split-container">
+				<!--Homepage-->
+				<section id="home" class="split-container page active visible">
 					
 					<!-- Row 1: Image Right (Default) -->
 					<div class="split-row">
@@ -118,6 +113,130 @@
 					</div>
 
 					</section>
+
+				<!--Commercial-->
+				<section id="commercial" class="split-container page">
+					<!--FOR IMAGE GRID-->
+					<div class="main">
+						<div class="work-heading"><h1>COMMERCIAL</h1></div>
+						<ul class="cbp-ig-grid-img">
+							<!--1-->
+							<li>
+								<div class="card-img">
+									<a href="#project-corp-lobby-amenities" data-target="project-corp-lobby-amenities">
+										<img  src="./img/Commercial/Corp Lobby & Amenities/4 - 1125 E CAMPBELL.jpeg" alt="Corporate Lobby">
+											<span class="image-caption">Corporate Lobby & Amenities</span>
+									</a>
+								</div>
+								
+							</li>
+							<!--2-->
+							<li>
+								<div class="card-img">
+									
+									<img  src="./img/Commercial/Corp Office/CORP OFFICE 1.jpg" alt="Corporate Lobby">
+									<a href="/destination-page" class="image-caption">
+							<span>Corp Office</span>
+							</a>
+								</div>
+							</li>
+							<!--3-->
+							<li>
+								<div class="card-img">
+									
+									<img  src="./img/Commercial/Rustic Office/Rustic_Office_3.jpg" alt="Corporate Lobby">
+									<a href="/destination-page" class="image-caption">
+							<span>Rustic Office</span>
+							</a>
+								</div>
+							</li>
+							<!--4-->
+							<li>
+								<div class="card-img">
+									
+									<img  src="./img/Commercial/Law Office/LAW OFFICE 2.JPG" alt="Corporate Lobby">
+									<a href="/destination-page" class="image-caption">
+							<span>Law Office</span>
+							</a>
+								</div>
+							</li>
+							<!--5-->
+							<li>
+								<div class="card-img">
+									
+									<img  src="./img/Commercial/Tech Office/Tech_Office_5.png" alt="Corporate Lobby">
+									<a href="/destination-page" class="image-caption">
+							<span>Tech Office</span>
+							</a>
+								</div>
+							</li>
+							<!--6-->
+							<li>
+								<div class="card-img">
+									
+									<img  src="./img/Commercial/Call Center/4 - CrescentBank.JPG" alt="Corporate Lobby">
+									<a href="/destination-page" class="image-caption">
+							<span>Call Center</span>
+							</a>
+								</div>
+							</li>
+							<!--7-->
+							<li>
+								<div class="card-img">
+									
+									<img  src="./img/Commercial/Medical Office Lobby/2 - 3310LiveOak001_20200909.JPG" alt="Corporate Lobby">
+									<a href="/destination-page" class="image-caption">
+							<span>Medical Office Lobby</span>
+							</a>
+								</div>
+							</li>
+							<!--8-->
+							<li>
+								<div class="card-img">
+									
+									<img  src="./img/Commercial/Non-Profit HQ/Mensa-Foundation_4.jpg" alt="Corporate Lobby">
+									<a href="/destination-page" class="image-caption">
+							<span>Non-profit HQ</span>
+							</a>
+								</div>
+							</li>
+							<!--9-->
+							<li>
+								<div class="card-img">
+									
+									<img  src="./img/Commercial/Renewable Energy Office/renewable-energy-office_1.jpg" alt="Corporate Lobby">
+									<a href="/destination-page" class="image-caption">
+							<span>Renewable Energy Office</span>
+							</a>
+								</div>
+							</li>
+						</ul>
+					</div>
+				
+				</section>
+
+				<!-- Commercial Project 1: Corp Lobby Amenities -->
+				<section id="project-corp-lobby-amenities" class="split-container page" data-parent="commercial">
+					<div class="project-intro">
+						<h1>Corporate Lobby & Amenities</h1>
+						<p class="project-description">
+						A concise, left-justified overview of the project, client goals, and creative execution. Keeping the description around 60–70 characters wide makes it comfortable to read on wide desktop screens.
+						</p>
+					</div>
+
+					<!-- Full-screen-width stacked images -->
+					<div class="full-width-gallery">
+						<img src="./img/Commercial/Renewable Energy Office/renewable-energy-office_1.jpg" alt="Project Alpha view 1">
+						<img src="images/alpha-2.jpg" alt="Project Alpha view 2">
+						<img src="images/alpha-3.jpg" alt="Project Alpha view 3">
+					</div>
+				</section>
+			
+			
+			
+			</div><!--End of Main-->
+	
+
 
 <footer class="site-footer">
   <div class="footer-container">
@@ -192,322 +311,89 @@
 
 
 
-				
-				<ul class="cbp-ig-grid">
-					<li >
-						<div class="card">
-							<h4>
-								12X8
-							</h4>
-							<h1>
-								FLOOR PLAN
-							</h1>
-							<img class="hero-img" src="./img/12x8-floorplan.png" alt="12-foot-tiny-house-floorplan">
-							
-							
-							<h1>
-								MODELS
-							</h1>
-							<h3>
-								THE MAIN CHARACTER <span class="span-italic">$35k</span>
-								<p>
-									My base and best.
 
-									
-								</p>
-							</h3>
-
-							<h3>
-								THE SHELL <span class="span-italic">$20k</span>
-								<p>
-									I pass the pre-drywall inspection, then you finish it your way.
-
-									
-								</p>
-							</h3>
-
-							<h3>
-								THE OFF-GRID <span class="span-italic">In Dev</span>
-								<p>
-									With solar, compost, gray water
-
-									
-								</p>
-							</h3>
-							
-							<h3 class="subtitle">
-								YOUR SIDE QUEST 
-								<p>
-									Each model comes with a custom build-out. For example: a special place for your cat, more book shelves, or extra spots for all your cookware.
-
-									
-								</p>
-							</h3>
-
-							<h3>
-								
-								<p style="border-bottom: none; padding-top: 1em;">
-									<span style="color:#fb3637;">**</span> Floorplan can be mirrored so the door is on the other side.
-
-									
-								</p>
-							</h3>
-						
-						</div>
-						
-					</li>
-				
-					<li >
-						<div class="card">
-							<h4>
-								16X8
-							</h4>
-							<h1>
-								FLOOR PLAN
-							</h1>
-							<img class="hero-img" src="./img/16x8-floorplan.png" alt="16-foot-tiny-house-floorplan">
-							<h1>
-								MODELS
-							</h1>
-							<h3>
-								THE MAIN CHARACTER <span class="span-italic">$35k</span>
-								<p>
-									My base and best.
-
-									
-								</p>
-							</h3>
-
-							<h3>
-								THE SHELL <span class="span-italic">$20k</span>
-								<p>
-									I pass the pre-drywall inspection, then you finish it your way.
-
-									
-								</p>
-							</h3>
-
-							<h3>
-								THE OFF-GRID <span class="span-italic">In Dev</span>
-								<p>
-									With solar, compost, gray water
-
-									
-								</p>
-							</h3>
-
-							<h3 class="subtitle">
-								YOUR SIDE QUEST 
-								<p>
-									Each model comes with a custom build-out. For example: a special place for your cat, more book shelves, or extra spots for all your cookware.
-
-									
-								</p>
-							</h3>
-
-							<h3>
-								
-								<p style="border-bottom: none; padding-top: 1em;">
-									<span style="color:#fb3637;">**</span> Floorplan can be mirrored so the door is on the other side.
-
-									
-								</p>
-							</h3>
-						
-						</div>
-					</li>
-					<li>
-						<div class="card">
-							<h4>
-								20X8
-							</h4>
-							<h1>
-								FLOOR PLAN
-							</h1>
-							<img class="hero-img" src="./img/12x8-floorplan.png" alt="20-foot-tiny-house-floorplan">
-							<h1>
-								MODELS
-							</h1>
-							<h3>
-								THE MAIN CHARACTER <span class="span-italic">$35k</span>
-								<p>
-									My base and best.
-
-									
-								</p>
-							</h3>
-
-							<h3>
-								THE SHELL <span class="span-italic">$20k</span>
-								<p>
-									I pass the pre-drywall inspection, then you finish it your way.
-
-									
-								</p>
-							</h3>
-
-							<h3>
-								THE OFF-GRID <span class="span-italic">In Dev</span>
-								<p>
-									With solar, compost, gray water
-
-									
-								</p>
-							</h3>
-						
-						</div>
-					</li>
-					
-				</ul>
-				
-			</div>
-		</div>
-
-
-
-		
-	<!--FOR IMAGE GRID-->
-			<div class="main">
-				<ul class="cbp-ig-grid-img">
-					<li>
-						<div class="card-img">
-							
-							<img  src="./img/12x8-kitchen.PNG" alt="tiny-house-kitchen">
-							
-							<h3>
-								Kitchen
-								
-							</h3>
-							<p>
-									My base and best.
-
-									
-								</p>
-						</div>
-						
-					</li>
-					<li>
-						<div class="card-img">
-							
-							<img  src="./img/8x12-bath.PNG" alt="tiny-house-bath">
-							
-							<h3>
-								Bath
-								
-							</h3>
-							<p>
-									My base and best.
-
-									
-								</p>
-						</div>
-					</li>
-					<li>
-						<div class="card-img">
-							
-							<img  src="./img/8x12-living.png" alt="tiny-house-living">
-							
-							<h3>
-								Living
-								
-							</h3>
-							<p>
-									My base and best.
-
-									
-								</p>
-						</div>
-					</li>
-					<li>
-						<div class="card-img">
-							
-							<img  src="./img/8x12-bedroom.PNG" alt="tiny-house-bedroom">
-							
-							<h3>
-								Bedroom
-								
-							</h3>
-							<p>
-									My base and best.
-
-									
-								</p>
-						</div>
-					</li>
-					<li>
-						<div class="card-img">
-							
-							<img  src="./img/12x8-kitchen.PNG" alt="Company Logo Icon">
-							
-							<h3>
-								Kitchen
-								
-							</h3>
-							<p>
-									My base and best.
-
-									
-								</p>
-						</div>
-					</li>
-					<li>
-						<div class="card-img">
-							
-							<img  src="./img/12x8-kitchen.PNG" alt="Company Logo Icon">
-							
-							<h3>
-								Kitchen
-								
-							</h3>
-							<p>
-									My base and best.
-
-									
-								</p>
-						</div>
-					</li>
-				</ul>
-			</div>
-
-
-	</body>
-
-
-	<footer class="mega-footer">
-  <!-- Top level: Multi-column structure -->
-  <div class="footer-columns">
-    <div class="footer-col">
-      
-      <ul>
-        <li><a href="#">Documents</a></li>
-        <li><a href="#">Legal</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      
-      <ul>
-        <li><a href="#">Warranty</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-    </div>
+			 <!-- Script outside <main> handling the smooth fade between <section> pages -->
+  <script>
+    const FADE_DURATION = 350; // Must match the 0.35s CSS transition
+    const pages = document.querySelectorAll('.page');
+    const navLinks = document.querySelectorAll('.nav-link');
 	
-  </div>
+    let isTransitioning = false;
 
+    function switchPage(targetId) {
+      const nextPage = document.getElementById(targetId);
+      const currentPage = document.querySelector('.page.active');
 
-  
-</footer>
+      // Do nothing if target doesn't exist, is already active, or is mid-fade
+      if (!nextPage || nextPage === currentPage || isTransitioning) return;
+      isTransitioning = true;
 
-  <div class="footer-cool">
-	<h1>
-		TINY 
-	</h1>
-	
-  </div>
+      // Update active state on navigation links
+      navLinks.forEach(link => {
+        link.classList.toggle('current', link.dataset.nav === activeNavName);
+      });
 
+      // 1. Trigger fade-out on the current page
+      if (currentPage) {
+        currentPage.classList.remove('visible');
+      }
+
+      // 2. Wait for fade-out to finish before swapping display
+      setTimeout(() => {
+        if (currentPage) {
+          currentPage.classList.remove('active');
+        }
+
+        // 3. Make next page active (display: block, opacity: 0)
+        nextPage.classList.add('active');
+
+        // 4. Force browser reflow so the CSS transition triggers cleanly
+        void nextPage.offsetWidth;
+
+        // 5. Trigger fade-in (opacity: 1)
+        nextPage.classList.add('visible');
+        window.scrollTo({ top: 0, behavior: 'instant' });
+
+        // Update URL hash without jumping
+        history.pushState(null, '', `#${targetId}`);
+        isTransitioning = false;
+      }, FADE_DURATION);
+    }
+
+    // Attach click listeners to any link/button with a data-target attribute
+    document.querySelectorAll('[data-target]').forEach(trigger => {
+      trigger.addEventListener('click', (e) => {
+        e.preventDefault();
+        const targetId = trigger.dataset.target;
+        switchPage(targetId);
+      });
+    });
+
+    // Support browser Back/Forward buttons and direct #hash links on load
+    function handleHashChange() {
+      const hash = window.location.hash.replace('#', '');
+      if (hash && document.getElementById(hash)) {
+        switchPage(hash);
+      }
+    }
+
+    window.addEventListener('hashchange', handleHashChange);
+    window.addEventListener('DOMContentLoaded', () => {
+      const initialHash = window.location.hash.replace('#', '');
+      if (initialHash && document.getElementById(initialHash)) {
+        pages.forEach(p => p.classList.remove('active', 'visible'));
+        const startPage = document.getElementById(initialHash);
+        startPage.classList.add('active', 'visible');
+        navLinks.forEach(link => {
+          link.classList.toggle('current', link.dataset.target === initialHash);
+        });
+      }
+    });
+  </script>
   
 
 
 
-	
+</body>
 	
 </html>

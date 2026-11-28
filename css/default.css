@@ -2,8 +2,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
 
 
-*, *:after, *:before { -webkit-box-sizing: border-box; -moz-box-sizing: border-box; box-sizing: border-box; }
-body, html { font-size: 100%; padding: 0; margin: 0;
+*, *::after, *::before { -webkit-box-sizing: border-box; -moz-box-sizing: border-box; box-sizing: border-box; }
+body, html { max-width: 100%; overflow-x: hidden; padding: 0; margin: 0;
 
 }
 
@@ -31,7 +31,21 @@ body {
 	background: #efefef;
 }
 
+.page {
+	display: none;
+	opacity: 0;
+	transition: opacity 0.2s ease-in-out;
+}
 
+.page.active {
+	display: block;
+}
+
+
+
+.page.visible {
+	opacity: 1;
+}
 
 a {
 	color: #202020;
@@ -131,15 +145,15 @@ a:hover {
   display: inline-flex;
   align-items: center;
   letter-spacing: 2px;
-  padding: 1em .5em;      
+  padding: .6em .5em;      
   font-size: 1em;
   color: #202020;         /* Custom link color */
   text-decoration: none;  /* Removes default underline */
   font-weight: 500;
   width: 100%;    
   justify-content: space-between;
-
-
+	text-transform: uppercase;
+	text-align: left;
   /* Smooth transition for the hover animation */
   transition: transform 0.25s ease, width 0.25s ease;
 }
@@ -167,18 +181,20 @@ a:hover {
 
 h1 {
 	
-	font-size: 2.4em;
-	line-height: 1.1em;
-	padding: 0 0 .4em 0;
+	font-size: 1.2em;
+	line-height: 2em;
+	letter-spacing: 2px;
+	color: #202020;
+	font-weight: 500;
 }
 
 .card h1 {
 	
 	font-size: 1.6em;
-	font-weight: 900;
+	
 	text-align: left;
 	font-style: italic;
-	color: #FB3637;
+	color: #202020;
 	padding: 0 0 .4em 1em;
 }
 
@@ -221,10 +237,16 @@ h3 p {
 
 }
 
+
+.work-heading {
+	padding: 0 2em;
+}
+
+
 .card-img h3 {
 	padding: 1em 0 0 1.5em;
 	border: none;
-	color: #DAD5CF;
+	color: #202020;
 	text-transform: uppercase;
 	letter-spacing: .1em;
 }
@@ -261,7 +283,7 @@ h4 {
 p {
 	padding: 0 0 .6em 0;
 	margin: 0 0 .8em 0;
-	border-bottom: solid 2px #202020;
+	
 }
 
 .span-italic {
@@ -345,7 +367,7 @@ p {
 }
 
 .hero-heading {
-	font-family: outfit;
+	font-family: Questrial;
 	font-weight: 900;
 	text-align: center;
 }
@@ -365,7 +387,7 @@ p {
 	border-radius: 100em;
 	border: none;
 	background: #FB3637;
-	font-family: Prompt;
+	font-family: Questrial;
 	font-weight: 800;
 	font-size: 1em;
 	text-transform: uppercase;
@@ -528,7 +550,63 @@ p {
 }
 
 
+/*Individual Project Detail Pages styles*/
+/* 1. Left-justified text header with clean side padding */
+.project-intro {
+  width: 100%;
+  padding: 2em;
+  text-align: left;
+}
 
+.project-intro h1 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem); /* Smoothly scales title size with screen */
+  line-height: 2em;
+  letter-spacing: 0;
+}
+
+.project-description {
+  max-width: 65ch;          /* Keeps text left-aligned without stretching into an unreadable single line */
+  color: #202020;
+  line-height: 1.4;
+}
+
+/* 2. Full-bleed image stack spanning 100% of the viewport width */
+.full-width-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;              /* Vertical spacing between full-width images */
+  width: 100%;             /* Stretches edge-to-edge across the entire browser window */
+      
+}
+
+.full-width-gallery img {
+    width: 100%;              /* Stretches full screen width */
+  aspect-ratio: 4 / 3;     /* Forces every image into the exact same proportions */
+  height: auto;             /* Scales smoothly as the screen gets smaller or bigger */
+  object-fit: cover;        /* Fills the frame cleanly and trims tiny size differences */
+  object-position: center;  /* Keeps the center of each photo framed */
+  
+}
+
+/* 3. Bottom navigation aligned with the top text */
+.project-bottom-nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 600px) {
+  .project-intro,
+  .project-bottom-nav {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .full-width-gallery {
+    gap: 0.75rem;           /* Slightly tighter vertical gap between images on phones */
+  }
+}
 
 
 
@@ -617,10 +695,6 @@ p {
     margin: 2em 0 0 2em;
 }
 
-.footer p {
-	border-bottom: none;
-}
-
 
 
 
@@ -661,4 +735,6 @@ p {
 	.hero h2 {
 		width: auto;
 	}
+
+	
 }

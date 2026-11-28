@@ -1,4 +1,4 @@
-@import url(https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700);
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
 
 
 
@@ -37,16 +37,17 @@
     flex-direction: column;
     flex-wrap: nowrap;
 	padding: 0 0 2em 0;
+	
 }
 
 .card-img {
 	display: flex;
-    border: solid 6px #FB3637;
-	border-radius: 2em;
+   
     flex-direction: column;
     flex-wrap: nowrap;
-	padding: 0 0 2em 0;
-	background-color: #202020;
+	
+  overflow: hidden;
+	
 }
 
 
@@ -55,10 +56,6 @@
 	border-top: none;
 }
 
-.cbp-ig-grid li:nth-child(3n-1),
-.cbp-ig-grid li:nth-child(3n-2) {
-	box-shadow: 1px 0 0 #ddd;
-}
 
 /* anchor style 
 .cbp-ig-grid li > a {
@@ -132,61 +129,7 @@
 
 
 
-@media screen and (max-width: 62.75em) {
-	.cbp-ig-grid {
-		width: 100%;
-	}
-	
-	
-	.cbp-ig-grid li {
-	}
 
-	/* reset the grid lines */
-	.cbp-ig-grid li:nth-child(-n+3){
-		border-top: 1px solid #ddd;
-	}
-
-	.cbp-ig-grid li:nth-child(3n-1),
-	.cbp-ig-grid li:nth-child(3n-2) {
-		box-shadow: none;
-	}
-
-	.cbp-ig-grid li:nth-child(-n+2){
-		border-top: none;
-	}
-
-	.cbp-ig-grid li:nth-child(2n-1) {
-		box-shadow: 1px 0 0 #ddd;
-	}
-}
-
-@media screen and (max-width: 41.6em) { 
-	.cbp-ig-grid li {
-		width: 100%;
-	}
-
-	.cbp-ig-grid li:nth-child(-n+2){
-		border-top: 1px solid #ddd;
-	}
-
-	.cbp-ig-grid li:nth-child(2n-1) {
-		box-shadow: none
-	}
-
-	.cbp-ig-grid li:first-child {
-		border-top: none;
-	}
-}
-
-@media screen and (max-width: 25em) { 
-	.cbp-ig-grid {
-		font-size: 80%;
-	}
-
-	.cbp-ig-grid .cbp-ig-category {
-		margin-top: 20px;
-	}
-}
 
 
 /*for image gallery*/
@@ -202,6 +145,7 @@
     align-content: space-between;
     justify-content: center;
 	gap:0 1em;
+	
 }
 
 /* Clear floats */
@@ -231,11 +175,18 @@
 	height: auto;
 	text-align: center;
 	border-top: 1px solid #ddd;
+	 
 }
 
 .cbp-ig-grid-img li img {
-	width: 100%;
-	border-radius: 1.6em 1.6em 0 0;
+	width: 450px;            /* Your fixed width (or percentage like 60%) */
+  max-width: 100%;         /* Prevents overflow on smaller screens */
+  aspect-ratio: 4 / 3;     /* Locks frame proportions (auto-calculates height) */
+  height: auto;            /* Lets aspect-ratio control the height */
+  flex-shrink: 0;          /* Stops Flexbox from squishing the image width */
+  object-fit: cover;       /* Fills the frame and crops excess edges without stretching */
+  object-position: center; /* Keeps the center of the image in view */
+  
 }
 
 /* we are using a combination of borders and box shadows to control the grid lines */
@@ -243,10 +194,6 @@
 	border-top: none;
 }
 
-.cbp-ig-grid-img li:nth-child(3n-1),
-.cbp-ig-grid-img li:nth-child(3n-2) {
-	box-shadow: 1px 0 0 #ddd;
-}
 
 
 
@@ -291,28 +238,59 @@
 }
 
 
+
+@media screen and (max-width: 62.75em) {
+	.cbp-ig-grid {
+		width: 100%;
+	}
+	
+	
+	.cbp-ig-grid-img li img {
+		width: 100%;
+	}
+
+	/* reset the grid lines */
+	.cbp-ig-grid li:nth-child(-n+3){
+		border-top: 1px solid #ddd;
+	}
+
+	.cbp-ig-grid li:nth-child(3n-1),
+	.cbp-ig-grid li:nth-child(3n-2) {
+		box-shadow: none;
+	}
+
+	.cbp-ig-grid li:nth-child(-n+2){
+		border-top: none;
+	}
+
+	
+}
+
+@media screen and (max-width: 41.6em) { 
+	.cbp-ig-grid li {
+		width: 100%;
+	}
+
+	
+}
+
+@media screen and (max-width: 25em) { 
+	.cbp-ig-grid {
+		font-size: 80%;
+	}
+
+	.cbp-ig-grid .cbp-ig-category {
+		margin-top: 20px;
+	}
+}
+
+
 @media screen and (max-width: 62.75em) {
 	.cbp-ig-grid-img li {
 		width: 47%;
 	}
 
-	/* reset the grid lines */
-	.cbp-ig-grid-img li:nth-child(-n+3){
-		border-top: 1px solid #ddd;
-	}
-
-	.cbp-ig-grid-img li:nth-child(3n-1),
-	.cbp-ig-grid-img li:nth-child(3n-2) {
-		box-shadow: none;
-	}
-
-	.cbp-ig-grid-img li:nth-child(-n+2){
-		border-top: none;
-	}
-
-	.cbp-ig-grid-img li:nth-child(2n-1) {
-		box-shadow: 1px 0 0 #ddd;
-	}
+	
 }
 
 @media screen and (max-width: 41.6em) { 
@@ -320,22 +298,13 @@
 		width: 100%;
 	}
 
-	.cbp-ig-grid-img li:nth-child(-n+2){
-		border-top: 1px solid #ddd;
-	}
-
-	.cbp-ig-grid-img li:nth-child(2n-1) {
-		box-shadow: none
-	}
-
-	.cbp-ig-grid-img li:first-child {
-		border-top: none;
-	}
+	
 }
 
 @media screen and (max-width: 25em) { 
 	.cbp-ig-grid-img {
 		font-size: 80%;
+		
 	}
 
 	.cbp-ig-grid-img .cbp-ig-category {
